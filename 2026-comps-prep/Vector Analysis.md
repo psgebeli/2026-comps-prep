@@ -1,0 +1,1 @@
+$\mathcal{S}$ 1.1.1: [[Vector Operations]] 
